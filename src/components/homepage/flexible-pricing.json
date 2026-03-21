@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_homepage_flexible_pricings",
+  "info": {
+    "displayName": "Flexible Pricing"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "cards": {
+      "type": "component",
+      "component": "homepage.flexible-card",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

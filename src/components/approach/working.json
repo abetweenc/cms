@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_approach_workings",
+  "info": {
+    "displayName": "Working"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "cards": {
+      "type": "component",
+      "component": "shared.block",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

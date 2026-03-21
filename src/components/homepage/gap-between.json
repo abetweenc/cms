@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_homepage_gap_betweens",
+  "info": {
+    "displayName": "Gap Between"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "text"
+    },
+    "description": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

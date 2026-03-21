@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_works_portals",
+  "info": {
+    "displayName": "Portal"
+  },
+  "options": {},
+  "attributes": {
+    "tag": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

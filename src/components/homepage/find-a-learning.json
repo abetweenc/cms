@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_homepage_find_a_learnings",
+  "info": {
+    "displayName": "Find a Learning"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "text"
+    },
+    "cta": {
+      "type": "component",
+      "component": "shared.link",
+      "repeatable": false
+    }
+  },
+  "config": {}
+}

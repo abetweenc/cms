@@ -1,0 +1,29 @@
+{
+  "collectionName": "components_homepage_flexible_cards",
+  "info": {
+    "displayName": "Flexible Card"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "price": {
+      "type": "string"
+    },
+    "days": {
+      "type": "text"
+    },
+    "lists": {
+      "type": "component",
+      "component": "elements.list",
+      "repeatable": true
+    },
+    "cta": {
+      "type": "component",
+      "component": "shared.link",
+      "repeatable": false
+    }
+  },
+  "config": {}
+}

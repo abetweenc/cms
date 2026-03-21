@@ -1,0 +1,48 @@
+{
+  "kind": "collectionType",
+  "collectionName": "pages",
+  "info": {
+    "singularName": "page",
+    "pluralName": "pages",
+    "displayName": "Page"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "slug": {
+      "type": "uid",
+      "targetField": "title"
+    },
+    "blocks": {
+      "type": "dynamiczone",
+      "components": [
+        "about.hero-section",
+        "about.began",
+        "about.drive",
+        "about.mission-vision",
+        "about.founder",
+        "about.growing",
+        "shared.common-cta",
+        "approach.approach",
+        "approach.hero-section",
+        "approach.environments",
+        "approach.supporting",
+        "approach.working",
+        "works.how",
+        "works.journey",
+        "works.safe",
+        "works.curriculum",
+        "works.future",
+        "works.portal",
+        "contact.happens",
+        "contact.faq",
+        "contact.questions"
+      ]
+    }
+  }
+}

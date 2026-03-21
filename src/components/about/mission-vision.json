@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_about_mission_visions",
+  "info": {
+    "displayName": "Mission Vision"
+  },
+  "options": {},
+  "attributes": {
+    "cards": {
+      "type": "component",
+      "component": "shared.text-card",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_approach_environments",
+  "info": {
+    "displayName": "Environments"
+  },
+  "options": {},
+  "attributes": {
+    "cards": {
+      "type": "component",
+      "component": "shared.card",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

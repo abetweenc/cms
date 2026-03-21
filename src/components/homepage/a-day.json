@@ -1,0 +1,28 @@
+{
+  "collectionName": "components_homepage_a_days",
+  "info": {
+    "displayName": "A Day"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "lists": {
+      "type": "component",
+      "component": "homepage.list",
+      "repeatable": true
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    }
+  },
+  "config": {}
+}

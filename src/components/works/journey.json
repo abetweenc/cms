@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_works_journeys",
+  "info": {
+    "displayName": "Journey"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "cards": {
+      "type": "component",
+      "component": "works.journey-card",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

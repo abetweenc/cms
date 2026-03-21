@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_homepage_welcoming_learnings",
+  "info": {
+    "displayName": "Welcoming Learning"
+  },
+  "options": {},
+  "attributes": {
+    "cards": {
+      "type": "component",
+      "component": "shared.card",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

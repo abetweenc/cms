@@ -1,0 +1,38 @@
+{
+  "collectionName": "components_layout_footers",
+  "info": {
+    "displayName": "Footer"
+  },
+  "options": {},
+  "attributes": {
+    "logo": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "description": {
+      "type": "text"
+    },
+    "platform": {
+      "type": "component",
+      "component": "shared.link",
+      "repeatable": true
+    },
+    "community": {
+      "type": "component",
+      "component": "shared.link",
+      "repeatable": true
+    },
+    "contact": {
+      "type": "component",
+      "component": "layout.contact-card",
+      "repeatable": true
+    },
+    "rights": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

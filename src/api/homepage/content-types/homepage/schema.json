@@ -1,0 +1,29 @@
+{
+  "kind": "singleType",
+  "collectionName": "homepages",
+  "info": {
+    "singularName": "homepage",
+    "pluralName": "homepages",
+    "displayName": "Homepage"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "blocks": {
+      "type": "dynamiczone",
+      "components": [
+        "homepage.hero-section",
+        "homepage.gap-between",
+        "homepage.core-values",
+        "homepage.how-it-works",
+        "homepage.flexible-pricing",
+        "homepage.quote",
+        "homepage.a-day",
+        "homepage.learning-spaces",
+        "homepage.find-a-learning"
+      ]
+    }
+  }
+}

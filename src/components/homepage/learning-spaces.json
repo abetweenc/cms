@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_homepage_learning_spaces",
+  "info": {
+    "displayName": "Learning Spaces"
+  },
+  "options": {},
+  "attributes": {
+    "cards": {
+      "type": "component",
+      "component": "shared.card",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

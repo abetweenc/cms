@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_about_begans",
+  "info": {
+    "displayName": "Began"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "richtext"
+    }
+  },
+  "config": {}
+}

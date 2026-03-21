@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_contact_questions",
+  "info": {
+    "displayName": "Questions"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "cards": {
+      "type": "component",
+      "component": "contact.faq",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

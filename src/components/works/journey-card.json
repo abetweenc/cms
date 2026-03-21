@@ -1,0 +1,31 @@
+{
+  "collectionName": "components_works_journey_cards",
+  "info": {
+    "displayName": "Journey Card"
+  },
+  "options": {},
+  "attributes": {
+    "count": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "lists": {
+      "type": "component",
+      "component": "shared.block",
+      "repeatable": true
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    }
+  },
+  "config": {}
+}

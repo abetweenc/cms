@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_works_futures",
+  "info": {
+    "displayName": "Future"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "cards": {
+      "type": "component",
+      "component": "shared.card",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

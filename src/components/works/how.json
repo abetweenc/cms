@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_works_hows",
+  "info": {
+    "displayName": "How"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

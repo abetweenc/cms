@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_contact_happens",
+  "info": {
+    "displayName": "Happens"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "lists": {
+      "type": "component",
+      "component": "shared.block",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}
